@@ -58,7 +58,8 @@ module.exports = {
   ],
   FONT_AWESOME:
     process.env.NEXT_PUBLIC_FONT_AWESOME_PATH ||
-'https://lf9-cdn-tos.bytecdntp.com/cdn/expire-1-M/font-awesome/6.0.0/css/all.min.css' // font-awesome 字体图标地址; 默认使用 CDN；若要使用本地文件可改为 '/vendor/fontawesome/css/all.min.css'；可选 CDN: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css
+    // 'https://lf9-cdn-tos.bytecdntp.com/cdn/expire-1-M/font-awesome/6.0.0/css/all.min.css' // font-awesome 字体图标地址; 默认使用 CDN；若要使用本地文件可改为 '/vendor/fontawesome/css/all.min.css'；可选 CDN: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css
+    '/vendor/fontawesome/css/all.min.css' // Codex 修改：默认使用已纳入 Git 的图标资源，避免依赖外部 CDN。
 
   // END ************网站字体*****************
 }

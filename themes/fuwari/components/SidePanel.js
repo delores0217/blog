@@ -28,7 +28,8 @@ const SidePanel = props => {
   const showToc =
     siteConfig('FUWARI_ARTICLE_TOC', true, CONFIG) &&
     post?.toc &&
-    post.toc.length > 1
+    // post.toc.length > 1
+    post.toc.length > 0 // Codex 修改：有一个可识别的标题时也显示侧栏目录。
 
   return (
     <aside className='space-y-4'>
